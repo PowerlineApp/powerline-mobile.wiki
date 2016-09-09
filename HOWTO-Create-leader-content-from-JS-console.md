@@ -56,3 +56,7 @@ poll:event published, ID: 220
 ```
 
 refresh activity newsfeed to see your event
+
+#### More info
+
+See this [code](https://github.com/PowerlineApp/powerline-mobile/blob/develop/www/js/services/leader-content-helpers.js)
