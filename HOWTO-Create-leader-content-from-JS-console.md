@@ -27,3 +27,5 @@ when successful, you should see following response in JS console:
 ```
 poll:petition published, ID: 217
 ```
+
+refresh the activity newsfeed to see the new petition.
