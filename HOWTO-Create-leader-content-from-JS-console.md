@@ -34,3 +34,18 @@ hint: to determine ID of the group you want to post into, visit group detail pag
 ```
 http://litava.eu/powerline-mobile/#/group/310
 ```
+
+#### To create poll:event
+
+use this JS console command:
+
+```
+h.createAndPublishPollEvent(desc, title, option1, option2, started_at, finish_at, groupID)
+```
+
+example:
+
+```
+h.createAndPublishPollEvent('description -- when do we meet?', 'title -- when do we meet?', 'today', 'tomorrow', '2016-09-07 09:52:33', '2016-09-16 09:52:33', 285)
+```
+
