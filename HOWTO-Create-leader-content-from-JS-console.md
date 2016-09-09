@@ -11,7 +11,7 @@
 var h = angular.element(document.body).injector().get('leaderContentHelper')
 ```
 
-#### To create (leader) petition, paste this command into JS console and press enter:
+### To create (leader) petition, paste this command into JS console and press enter:
 
 ```
 h.createAndPublishPollPetition('petition title', 'petition body', 'answer 1', 'answer 2', groupID)
@@ -35,7 +35,7 @@ hint: to determine ID of the group you want to post into, visit group detail pag
 http://litava.eu/powerline-mobile/#/group/310
 ```
 
-#### To create poll:event
+### To create poll:event
 
 use this JS console command:
 
@@ -57,6 +57,6 @@ poll:event published, ID: 220
 
 refresh activity newsfeed to see your event
 
-#### More info
+### More info
 
 See this [code](https://github.com/PowerlineApp/powerline-mobile/blob/develop/www/js/services/leader-content-helpers.js)
