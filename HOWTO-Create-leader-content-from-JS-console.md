@@ -49,3 +49,8 @@ example:
 h.createAndPublishPollEvent('description -- when do we meet?', 'title -- when do we meet?', 'today', 'tomorrow', '2016-09-07 09:52:33', '2016-09-16 09:52:33', 285)
 ```
 
+if successful, you will see in JS console following output:
+
+```
+poll:event published, ID: 220
+```
