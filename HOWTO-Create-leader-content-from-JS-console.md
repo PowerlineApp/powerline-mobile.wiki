@@ -54,3 +54,5 @@ if successful, you will see in JS console following output:
 ```
 poll:event published, ID: 220
 ```
+
+refresh activity newsfeed to see your event
