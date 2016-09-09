@@ -4,3 +4,26 @@
 
 
 <img width="800" alt="screen shot 2016-09-09 at 18 37 12" src="https://cloud.githubusercontent.com/assets/225506/18394913/7931509e-76bc-11e6-8fc6-f5b2ed63f147.png">
+
+4. paste this command into JS console and press enter:
+
+```
+var h = angular.element(document.body).injector().get('leaderContentHelper')
+```
+
+#### To create (leader) petition, paste this command into JS console and press enter:
+
+```
+h.createAndPublishPollPetition('petition title', 'petition body', 'answer 1', 'answer 2', groupID)
+```
+
+example:
+```
+h.createAndPublishPollPetition('petition by Peter10', 'bodytext', 'a1', 'a2', 285)
+```
+
+when successful, you should see following response in JS console:
+
+```
+poll:petition published, ID: 217
+```
