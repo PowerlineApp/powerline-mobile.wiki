@@ -29,3 +29,8 @@ poll:petition published, ID: 217
 ```
 
 refresh the activity newsfeed to see the new petition.
+
+hint: to find out group's ID, visit group detail page and check the ID in URL, example:
+```
+http://litava.eu/powerline-mobile/#/group/310
+```
