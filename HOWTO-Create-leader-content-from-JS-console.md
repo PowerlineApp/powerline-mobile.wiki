@@ -76,6 +76,12 @@ example:
 h.createAndPublishPollPoll('ahoj svet', 'odpoved1', 'odpoved2', 285)
 ```
 
+on success you will see:
+
+```
+poll:poll published, ID: 233
+```
+
 ### More info
 
 See this [code](https://github.com/PowerlineApp/powerline-mobile/blob/develop/www/js/services/leader-content-helpers.js)
