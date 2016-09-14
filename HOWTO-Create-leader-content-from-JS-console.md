@@ -93,6 +93,13 @@ on success you will see:
 ```
 poll:news published, ID: 234
 ```
+
+### To create poll:payment
+
+```
+h.createAndPublishPollPayment('title', 'subject', 'amount1', 'amount2', 285)
+```
+
 ### More info
 
 See this [code](https://github.com/PowerlineApp/powerline-mobile/blob/develop/www/js/services/leader-content-helpers.js)
