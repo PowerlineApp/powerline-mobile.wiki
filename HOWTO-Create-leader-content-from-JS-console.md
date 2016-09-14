@@ -100,6 +100,15 @@ poll:news published, ID: 234
 h.createAndPublishPollPayment('title', 'subject', 'amount1', 'amount2', 285)
 ```
 
+### To create crowdfunding poll:payment
+
+```
+h.createAndPublishPollCrowfudingPayment('title', 'subject', 'amount1', 'amount2', 'goal amount', 'deadline', 285)
+```
+
+```
+h.createAndPublishPollCrowfudingPayment('kickstart me', 'i need money', 10, 50, 5000, "2016-09-20 09:52:33", 285)
+```
 ### More info
 
 See this [code](https://github.com/PowerlineApp/powerline-mobile/blob/develop/www/js/services/leader-content-helpers.js)
