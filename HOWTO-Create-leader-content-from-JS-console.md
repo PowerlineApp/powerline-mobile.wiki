@@ -65,7 +65,6 @@ refresh activity newsfeed to see your event
 
 ### To create poll:group (question)
 
-
 ```
 h.createAndPublishPollPoll('subject', 'answer1', 'answer2', groupID)
 ```
@@ -82,6 +81,18 @@ on success you will see:
 poll:poll published, ID: 233
 ```
 
+### To create poll:news
+
+```
+h.createAndPublishPollNews('some news from us', 'answer1', 'answer2', 285)
+
+```
+
+on success you will see:
+
+```
+poll:news published, ID: 234
+```
 ### More info
 
 See this [code](https://github.com/PowerlineApp/powerline-mobile/blob/develop/www/js/services/leader-content-helpers.js)
