@@ -63,6 +63,19 @@ poll:event published, ID: 220
 
 refresh activity newsfeed to see your event
 
+### To create poll:group (question)
+
+
+```
+h.createAndPublishPollPoll('subject', 'answer1', 'answer2', groupID)
+```
+
+example:
+
+```
+h.createAndPublishPollPoll('ahoj svet', 'odpoved1', 'odpoved2', 285)
+```
+
 ### More info
 
 See this [code](https://github.com/PowerlineApp/powerline-mobile/blob/develop/www/js/services/leader-content-helpers.js)
