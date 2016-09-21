@@ -109,6 +109,19 @@ h.createAndPublishPollCrowfudingPayment('title', 'subject', 'amount1', 'amount2'
 ```
 h.createAndPublishPollCrowfudingPayment('kickstart me', 'i need money', 10, 50, 5000, "2016-09-20 09:52:33", 285)
 ```
+
+### Invite user to a group
+
+```
+h.inviteUserToGroup(userLogin, groupID)
+```
+
+example
+```
+h.inviteUserToGroup('Peter12', 311)
+```
+
+
 ### More info
 
 See this [code](https://github.com/PowerlineApp/powerline-mobile/blob/develop/www/js/services/leader-content-helpers.js)
