@@ -121,6 +121,31 @@ example
 h.inviteUserToGroup('Peter12', 311)
 ```
 
+### Change group permissions
+
+```
+h.setGroupPermissions([permissions], groupID)
+```
+
+example
+
+```
+h.setGroupPermissions(['permissions_city', 'permissions_email'], 309)
+```
+
+list of available permissions:
+```
+permissions_name
+permissions_contacts
+permissions_address
+permissions_city
+permissions_state	
+permissions_country
+permissions_zip_code		
+permissions_email	
+permissions_phone		
+permissions_responses
+```
 
 ### More info
 
