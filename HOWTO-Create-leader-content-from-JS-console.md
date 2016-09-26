@@ -97,18 +97,29 @@ poll:news published, ID: 234
 ### To create poll:payment
 
 ```
-h.createAndPublishPollPayment('title', 'subject', 'amount1', 'amount2', 285)
+h.createAndPublishPollPayment(title, description, amount1, amount1description, amount2, amount2description, groupID)
 ```
+
+example:
+```
+h.createAndPublishPollPayment('gimme money 8', 'hi there', 10, 'thank you', 20, 'thank you more', 285)
+```
+
+Please note that it will also automatically create third option with flag isUserAmount.
 
 ### To create crowdfunding poll:payment
 
 ```
-h.createAndPublishPollCrowfudingPayment('title', 'subject', 'amount1', 'amount2', 'goal amount', 'deadline', 285)
+h.createAndPublishPollCrowfudingPayment(title, subject, amount1, amount1desc, amount2, amount2desc, crowdfunding_goal_amount, crowdfunding_deadline, groupID)
 ```
 
 ```
-h.createAndPublishPollCrowfudingPayment('kickstart me', 'i need money', 10, 50, 5000, "2016-09-20 09:52:33", 285)
+h.createAndPublishPollCrowfudingPayment('crowdfund 5', 'i need money', 10, 'thank you', 50, 'thank you more', 5000, "2016-09-30 09:52:33", 285)
 ```
+
+Please note that it will also automatically create third option with flag isUserAmount.
+
+
 
 ### Invite user to a group
 
