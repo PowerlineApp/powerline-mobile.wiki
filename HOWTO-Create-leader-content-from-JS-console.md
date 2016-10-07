@@ -158,6 +158,12 @@ permissions_phone
 permissions_responses
 ```
 
+### Create Announcement
+
+```
+h.createAndPublishAnnouncement('text', groupID)
+```
+
 ### More info
 
 See this [code](https://github.com/PowerlineApp/powerline-mobile/blob/develop/www/js/services/leader-content-helpers.js)
