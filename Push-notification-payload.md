@@ -30,6 +30,7 @@ example:
 * one has to dive deep the reach entity details (i.e. `target.entity`), which leads to [such complicated if conditions](https://github.com/PowerlineApp/powerline-mobile/blob/develop/www/js/services/push-notification-callbacks.js#L34)
 * push notification type is confusing, sometimes it uses dashes, other times underscores, sometimes there is verb, other times not.
 
+Here is current [business logic](https://github.com/PowerlineApp/powerline-mobile/blob/develop/www/js/services/push-notification-callbacks.js) of processing the push notification data.
 
 Here is example how the notification should look like:
 
@@ -55,6 +56,7 @@ Here is example how the notification should look like:
 * group
 * group-news
 * group-petition
+* group-event
 * group-payment
 * group-payment-crowdfunding
 * group-question
@@ -62,9 +64,9 @@ Here is example how the notification should look like:
 
 ### Push notification type verbs
 
-* commented
 * created
 * commented
 * voted
 * signed
 * invited
+* changed
