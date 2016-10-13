@@ -38,10 +38,10 @@ Here is example how the notification should look like:
 * `additionalData`
  * `badgeCount`  - badge count
  * `notificationID` - notification unique ID
- * `notificationType` -- type of push notification, e.g. `boosted_post`
+ * `notificationType` -- type of push notification, e.g. `post-boosted`
  * `actions` -- action buttons, only on Android
    * example: `[{"callback":"app.upvote","icon":"Upvote","title":"Upvote"}]`
  * `entity`
    * `id` -- e.g. post ID
-    * `type` -- e.g. `post`
+    * `type` -- entity type, e.g. `post`
     * other attributes, e.g. `commentID`
