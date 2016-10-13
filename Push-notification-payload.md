@@ -28,7 +28,7 @@ example:
 * badge count is there twice
 * I do not understand why there is additionalData twice : `additionalData.additionalData.badgeCount`
 * one has to dive deep the reach entity details (i.e. `target.entity`), which leads to [such complicated if conditions](https://github.com/PowerlineApp/powerline-mobile/blob/develop/www/js/services/push-notification-callbacks.js#L34)
-* the push notification type should use unified format: `<entityType>-<verb>`, e.g. `post-created`.
+* the push notification type should use unified format: `<entityType>-<verb>`, e.g. `post-created`. use dashes, no underscores.
 
 Here is example how the notification should look like:
 
