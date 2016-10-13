@@ -47,6 +47,7 @@ Here is example how the notification should look like:
  * `entity`
    * `id` -- e.g. post ID
     * `type` -- entity type, e.g. `post`
+    * `isOwn` -- true if item is created by recepient of this push notification
     * other attributes, e.g. `commentID`
 
 ### Entity types:
