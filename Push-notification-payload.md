@@ -35,8 +35,8 @@ Here is example how the notification should look like:
 * `title` - usually username, e.g. `John Doe`
 * `message` - message description text (e.g. `posted Learn to fly`
 * `image` - notification image URL
-* `badgeCount`  - badge count
 * `additionalData`
+ * `badgeCount`  - badge count
  * `notificationType` -- type of push notification, e.g. `boosted_post`
  * `actions` -- action buttons, only on Android
    * example: `[{"callback":"app.upvote","icon":"Upvote","title":"Upvote"}]`
