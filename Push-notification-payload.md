@@ -59,3 +59,12 @@ Here is example how the notification should look like:
 * group-payment-crowdfunding
 * group-question
 * announcement
+
+### Push notification type verbs
+
+* commented
+* created
+* commented
+* voted
+* signed
+* invited
