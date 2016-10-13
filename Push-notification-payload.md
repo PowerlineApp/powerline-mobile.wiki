@@ -42,5 +42,5 @@ Here is example how the notification should look like:
    * example: `[{"callback":"app.upvote","icon":"Upvote","title":"Upvote"}]`
  * `entity`
    * `id` -- e.g. post ID
-   * `type` -- e.g. `post-created`
-   * other attributes, e.g. `commentID`
+    * `type` -- e.g. `post-created`
+    * other attributes, e.g. `commentID`
