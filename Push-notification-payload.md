@@ -42,7 +42,7 @@ Here is example how the notification should look like:
  * `notificationID` - notification unique ID
  * `notificationType` -- type of push notification, e.g. `post-boosted`
    * use unified format: `<entityType>-<verb>`, e.g. `post-created`. use dashes, no underscores.
-   * is is own, user prefix `own-<entityType>-<verb>`
+    * is is own, user prefix `own-<entityType>-<verb>`
  * `actions` -- action buttons, only on Android
    * example: `[{"callback":"app.upvote","icon":"Upvote","title":"Upvote"}]`
  * `entity`
