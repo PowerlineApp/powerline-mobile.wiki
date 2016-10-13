@@ -61,6 +61,7 @@ Here is example how the notification should look like:
 * group-payment-crowdfunding
 * group-question
 * announcement
+* user
 
 ### Push notification type verbs
 
