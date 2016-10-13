@@ -47,3 +47,15 @@ Here is example how the notification should look like:
    * `id` -- e.g. post ID
     * `type` -- entity type, e.g. `post`
     * other attributes, e.g. `commentID`
+
+### Entity types:
+
+* post
+* user-petition
+* group
+* group-news
+* group-petition
+* group-payment
+* group-payment-crowdfunding
+* group-question
+* announcement
