@@ -27,7 +27,7 @@ example:
 * there is `type` twice, but they have different meaning, one is push notification type and other is entity type..they can be easily mistreated in code
 * badge count is there twice
 * I do not understand why there is additionalData twice : `additionalData.additionalData.badgeCount`
-* it is useless to dive that deep the reach entity details (i.e. `target.entity`), which leads to [such complicated if conditions](https://github.com/PowerlineApp/powerline-mobile/blob/develop/www/js/services/push-notification-callbacks.js#L34)
+* one has to dive deep the reach entity details (i.e. `target.entity`), which leads to [such complicated if conditions](https://github.com/PowerlineApp/powerline-mobile/blob/develop/www/js/services/push-notification-callbacks.js#L34)
 * the push notification types should use unified format: <subject>-<verb>, e.g. `post-created`.
 
 Here is example how the notification should look like:
